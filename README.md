@@ -1,5 +1,6 @@
 # AxiomOS: The Ultimate Distributed Secure Microkernel
 100% Pure Rust | Mathematical Security via seL4 Formal Verification | Distributed Architecture inherited from HarmonyOS | Post-Quantum Resilient OS Kernel
+![](./assets/readme-banner.jpeg)
 
 ------------------------------
 ## 🚀 Project Overview
