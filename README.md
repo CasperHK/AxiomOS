@@ -50,6 +50,7 @@ We address the critical gaps in the current ecosystem: seL4 lacks distributed ca
 │ Implementation: 100% Pure Rust, Memory Safety Mechanisms        │
 └─────────────────────────────────────────────────────────────────┘
 ```
+![System Architecture Diagram](./assets/system-architecture-diagram.jpeg)
 
 ------------------------------
 ## 📊 Comparison
